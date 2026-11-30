@@ -1,55 +1,30 @@
-# Hi, I'm Shohrab Hossen Niaz
+# Shohrab Hossen Niaz
 
-**Lead DevOps Engineer** · MS Cybersecurity · 6+ years Kubernetes, Terraform, Azure/AWS
+**Cyber security researcher** and Senior DevOps / Platform Engineer in Adelaide, South Australia.
+MSc Cyber Security & Forensics, University of the Sunshine Coast.
 
-Platform engineering, GitOps, and DevSecOps — with CI-backed repos and hands-on Kubernetes labs (kind, Argo CD, Prometheus/Grafana).
+Research focus: **LLM-driven security repair of Infrastructure-as-Code** (Terraform and Kubernetes), and the verification step that a scanner-green fix still has to pass before anyone should apply it. Also: cloud-native DevSecOps, Kubernetes platform security, and identity lifecycle automation.
 
-[![devsecops-pipeline](https://github.com/shohrabniaz/devsecops-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/shohrabniaz/devsecops-pipeline/actions)
-[![terraform-modules](https://github.com/shohrabniaz/terraform-modules/actions/workflows/terraform.yml/badge.svg)](https://github.com/shohrabniaz/terraform-modules/actions)
-[![gitops-platform](https://github.com/shohrabniaz/gitops-platform/actions/workflows/validate.yml/badge.svg)](https://github.com/shohrabniaz/gitops-platform/actions)
+Current work: an empirical study of LLM repair on Kubernetes and Terraform artefacts for **EASE 2027** (*in preparation*), and the open tools below that put that loop into CI, Jira, and a small explanatory demo.
 
-## Featured work
+## Research software
 
-| Project | Focus |
-|---------|--------|
-| [**devsecops-pipeline**](https://github.com/shohrabniaz/devsecops-pipeline) | Semgrep, Checkov, Trivy, SBOM, compliance report |
-| [**multi-cloud-terraform-stacks**](https://github.com/shohrabniaz/multi-cloud-terraform-stacks) | AWS / Azure / GCP Terraform reference stacks |
-| [**aks-terraform-module**](https://github.com/shohrabniaz/aks-terraform-module) | Production-oriented AKS Terraform module |
-| [**gitops-platform**](https://github.com/shohrabniaz/gitops-platform) | Argo CD app-of-apps, automated sync |
-| [**cicd-pipeline-templates**](https://github.com/shohrabniaz/cicd-pipeline-templates) | Reusable GitHub Actions + Jenkins DevSecOps |
-| [**terraform-modules**](https://github.com/shohrabniaz/terraform-modules) | Hub-spoke + AKS modules, remote state docs |
+| Project | What it is |
+|---------|------------|
+| [**ease-bot**](https://github.com/shohrabniaz/ease-bot) | GitHub Action: Checkov + Trivy findings, an LLM proposed fix, then `terraform validate` / `kubeconform` and an intent check before the fix is posted as a PR suggestion |
+| [**shipguard-iac**](https://github.com/shohrabniaz/shipguard-iac) | The same verified-repair idea as an Atlassian Forge app for Jira and Rovo (Codegeist 2026) |
+| [**misconfig-explained**](https://github.com/shohrabniaz/misconfig-explained) | Browser demo: plain-English explanations and verified/partial/rejected fixes |
+| [**jml-identity-lifecycle-automation**](https://github.com/shohrabniaz/jml-identity-lifecycle-automation) | Laboratory artefact: joiner-mover-leaver automation on Entra ID Free |
 
-## More portfolio repos
+Supporting engineering work that I still maintain includes an [AKS Terraform module](https://github.com/shohrabniaz/aks-terraform-module) and a small [Azure posture scanner](https://github.com/shohrabniaz/cloud-security-scanner).
 
-| Project | Description |
-|---------|-------------|
-| [k8s-observability-stack](https://github.com/shohrabniaz/k8s-observability-stack) | Prometheus, Grafana on Kubernetes |
-| [azure-landing-zone-terraform](https://github.com/shohrabniaz/azure-landing-zone-terraform) | Enterprise Azure landing zone (Terraform) |
-| [sentinel-soc-lab](https://github.com/shohrabniaz/sentinel-soc-lab) | Azure Sentinel SOC lab |
-| [ai-incident-copilot](https://github.com/shohrabniaz/ai-incident-copilot) | AI-assisted Kubernetes incident RCA |
-| [finops-guardian](https://github.com/shohrabniaz/finops-guardian) | Cloud cost leak detection |
-| [platform-portal](https://github.com/shohrabniaz/platform-portal) | Backstage developer portal catalog |
-| [cloud-security-scanner](https://github.com/shohrabniaz/cloud-security-scanner) | Multi-cloud posture checks |
+## Links
 
-## Certifications
-
-- **CKA** — Certified Kubernetes Administrator
-- Fortinet NSE 1–3
-- Microsoft AZ-900 / SC-900 (in progress)
-- GitHub Foundations GH-900 (in progress)
-- Cisco Introduction to Cybersecurity
-
-## Skills
-
-`Terraform` · `Kubernetes` · `GitOps` · `DevSecOps` · `Platform Engineering` · `SRE` · `Azure` · `AWS` · `GCP`
-
-## Contact
-
-- Email: shohrab.niaz@gmail.com
+- Site: [www.shohrabniaz.com](https://www.shohrabniaz.com)
+- Research: [www.shohrabniaz.com/research](https://www.shohrabniaz.com/research/)
+- Google Scholar: [citations?user=V3Vwc2EAAAAJ](https://scholar.google.com/citations?user=V3Vwc2EAAAAJ)
+- ORCID: [0009-0003-3036-4382](https://orcid.org/0009-0003-3036-4382)
 - LinkedIn: [linkedin.com/in/shohrabniaz](https://www.linkedin.com/in/shohrabniaz)
-- GitHub: [@shohrabniaz](https://github.com/shohrabniaz)
-- Location: Adelaide, Australia
+- Email: niaz@shohrabniaz.com
 
----
-
-_Open to Platform Engineer, Senior DevOps, DevSecOps, and Cloud Security roles in Australia._
+Certified Kubernetes Administrator (CKA). Further certifications and the academic CV are on the [site](https://www.shohrabniaz.com/cv/).
